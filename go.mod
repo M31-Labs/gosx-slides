@@ -5,7 +5,7 @@ go 1.26
 require (
 	github.com/dop251/goja v0.0.0-20261004200024-481fdb442bb4
 	github.com/fsnotify/fsnotify v1.9.0
-	github.com/odvcencio/gotreesitter v0.56.0
+	github.com/odvcencio/gotreesitter v0.59.0
 	golang.org/x/net v0.57.0
 	golang.org/x/sys v0.47.0
 	gopkg.in/yaml.v3 v3.0.1
